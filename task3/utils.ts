@@ -1,0 +1,8 @@
+export function capitalize(str: string) {
+	if (!str) return "";
+	return str[0].toUpperCase() + str.slice(1);
+}
+
+export function logMessage(msg: string) {
+	console.log(msg);
+}
